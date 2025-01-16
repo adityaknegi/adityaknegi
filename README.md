@@ -19,13 +19,6 @@
 - 💬 Ask me about web development and programming.
 - ⚡ Fun fact: I love to travel and explore new places.
 
-## 📊 GitHub Stats
-
-![My GitHub stats](https://github-readme-stats.vercel.app/api?username=adityaknegi&show_icons=true&theme=transparent)
-
-## 📌 Language Stats
-
-![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=adityaknegi&layout=compact&theme=transparent)
 
 ## 🤝 Let's Connect!
 
