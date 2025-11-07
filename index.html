@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aditya Negi - Web Developer Portfolio">
+    <meta name="author" content="Aditya Negi">
+    <title>Aditya Negi - Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a href="#home">Aditya<span class="accent">.</span></a>
+            </div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <div class="hero__subtitle">Hello, I'm</div>
+                    <h1 class="hero__title">Aditya Negi</h1>
+                    <div class="hero__description">
+                        <span class="typing-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="hero__text">
+                        Passionate web developer focused on creating beautiful, functional, and user-friendly digital experiences.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Get In Touch
+                        </a>
+                        <a href="Aditya_9805846331.pdf" class="btn btn-secondary" download>
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+                    <div class="hero__social">
+                        <a href="https://github.com/adityaknegi" target="_blank" rel="noopener" class="social__link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/negi1/" target="_blank" rel="noopener" class="social__link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:adityaknegi@gmail.com" class="social__link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__blob">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#6366f1" d="M44.7,-76.4C58.8,-69.2,71.8,-59.1,79.6,-45.8C87.4,-32.6,90,-16.3,88.5,-0.9C87,14.6,81.4,29.2,73.1,42.8C64.8,56.4,53.8,69,40.1,76.3C26.4,83.6,10,85.6,-5.8,84.3C-21.6,83,-43.2,78.4,-58.3,68.2C-73.4,58,-82,42.2,-86.4,25.2C-90.8,8.2,-91,-10,-84.9,-25.7C-78.8,-41.4,-66.4,-54.6,-52.1,-61.7C-37.8,-68.8,-21.6,-69.8,-5.8,-70.8C10,-71.8,30.6,-83.6,44.7,-76.4Z" transform="translate(100 100)" />
+                        </svg>
+                        <div class="hero__img-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section__title">About Me</h2>
+                <div class="section__subtitle">Get to know me</div>
+
+                <div class="about__container">
+                    <div class="about__content">
+                        <div class="about__description">
+                            <p>I'm a passionate web developer focused on improving my coding skills and learning new technologies. I love creating responsive, user-friendly applications that solve real-world problems.</p>
+                            <p>Currently, I'm working on various projects that challenge me to grow as a developer. I enjoy exploring new frameworks and best practices in web development.</p>
+                        </div>
+
+                        <div class="about__info">
+                            <div class="about__box">
+                                <i class="fas fa-code"></i>
+                                <h3>Clean Code</h3>
+                                <span>Writing maintainable and scalable solutions</span>
+                            </div>
+                            <div class="about__box">
+                                <i class="fas fa-mobile-alt"></i>
+                                <h3>Responsive</h3>
+                                <span>Mobile-first approach to design</span>
+                            </div>
+                            <div class="about__box">
+                                <i class="fas fa-rocket"></i>
+                                <h3>Performance</h3>
+                                <span>Optimized for speed and efficiency</span>
+                            </div>
+                        </div>
+
+                        <div class="about__facts">
+                            <div class="fact">
+                                <i class="fas fa-laptop-code"></i>
+                                <div>
+                                    <h4>Current Focus</h4>
+                                    <p>Improving coding skills and learning new frameworks</p>
+                                </div>
+                            </div>
+                            <div class="fact">
+                                <i class="fas fa-plane"></i>
+                                <div>
+                                    <h4>Fun Fact</h4>
+                                    <p>I love to travel and explore new places</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section__title">Projects</h2>
+                <div class="section__subtitle">My recent work</div>
+
+                <div class="projects__container">
+                    <div class="project__card">
+                        <div class="project__icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="project__title">MoneyFit.io</h3>
+                        <p class="project__description">
+                            A comprehensive investment tracking platform that helps users monitor and manage their financial portfolio with real-time updates and analytics.
+                        </p>
+                        <div class="project__tags">
+                            <span class="tag">Finance</span>
+                            <span class="tag">Analytics</span>
+                            <span class="tag">Web App</span>
+                        </div>
+                        <a href="https://moneyfit.io/" target="_blank" rel="noopener" class="project__link">
+                            View Project <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="project__card">
+                        <div class="project__icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="project__title">Portfolio Website</h3>
+                        <p class="project__description">
+                            Modern and responsive portfolio website built with Next.js, showcasing projects and skills with smooth animations and clean design.
+                        </p>
+                        <div class="project__tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                        <a href="https://nextjs-git-main-adityaknegi.vercel.app/" target="_blank" rel="noopener" class="project__link">
+                            View Project <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="project__card">
+                        <div class="project__icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3 class="project__title">More Projects</h3>
+                        <p class="project__description">
+                            Explore more of my work on GitHub, where I share various projects and contributions to open-source development.
+                        </p>
+                        <div class="project__tags">
+                            <span class="tag">Open Source</span>
+                            <span class="tag">Collaboration</span>
+                        </div>
+                        <a href="https://github.com/adityaknegi" target="_blank" rel="noopener" class="project__link">
+                            View GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title">Get In Touch</h2>
+                <div class="section__subtitle">Let's work together</div>
+
+                <div class="contact__container">
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Email</h3>
+                            <a href="mailto:adityaknegi@gmail.com">adityaknegi@gmail.com</a>
+                        </div>
+                        <div class="contact__card">
+                            <i class="fab fa-linkedin"></i>
+                            <h3>LinkedIn</h3>
+                            <a href="https://www.linkedin.com/in/negi1/" target="_blank" rel="noopener">Connect with me</a>
+                        </div>
+                        <div class="contact__card">
+                            <i class="fab fa-github"></i>
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/adityaknegi" target="_blank" rel="noopener">@adityaknegi</a>
+                        </div>
+                    </div>
+
+                    <div class="contact__cta">
+                        <p class="contact__message">
+                            I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, feel free to reach out!
+                        </p>
+                        <a href="mailto:adityaknegi@gmail.com" class="btn btn-primary btn-large">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <a href="#home">Aditya<span class="accent">.</span></a>
+                </div>
+                <div class="footer__social">
+                    <a href="https://github.com/adityaknegi" target="_blank" rel="noopener">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/negi1/" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:adityaknegi@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer__copy">
+                &copy; 2025 Aditya Negi. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
