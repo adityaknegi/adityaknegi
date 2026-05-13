@@ -12,7 +12,7 @@ Welcome to my GitHub profile! Feel free to explore my projects and connect with 
 ## 🚀 Quick Links
 
 - [📈 Track your investments](https://moneyfit.io/)
-- [🌐 Portfolio Website](https://nextjs-git-main-adityaknegi.vercel.app/)
+- [🌐 Portfolio Website](https://aditya-negi-adityaknegis-projects.vercel.app/)
 
 ## 💼 About Me
 
