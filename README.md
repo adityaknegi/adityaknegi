@@ -1,29 +1,33 @@
-# 👋 Hi there!
+# Aditya Kumar
 
-Welcome to my GitHub profile! Feel free to explore my projects and connect with me.
+Full stack developer with 5+ years of experience. Currently working as Tech Lead at a Singapore-based product agency, building SaaS products for founders.
 
+I work mostly with **Next.js**, **TypeScript**, **Node.js**, and **Python**.
 
+---
 
-## 📬 Contact
+## Side Projects
+
+Small things I built:
+
+- **MemePe** — AI meme marketing tool *(discontinued)*
+- **BoringLead** — LinkedIn lead generation tool, made $600+ in revenue *(discontinued)*
+- **WeeklyAPI** — collection of 50+ free web tools *(discontinued)*
+
+---
+
+## Stack
+
+```
+Frontend   →  Next.js, React, TypeScript
+Backend    →  Node.js, Express.js,flask, Django, Python
+Database   →  PostgreSQL, Supabase
+DevOps     →  AWS, Docker, Render, CI/CD
+```
+
+---
+
+## Contact
 
 - Email: [adityaknegi@gmail.com](mailto:adityaknegi@gmail.com)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/negi1/)
-
-## 🚀 Quick Links
-
-- [📈 Track your investments](https://moneyfit.io/)
-- [🌐 Portfolio Website](https://aditya-negi-adityaknegis-projects.vercel.app/)
-
-## 💼 About Me
-
-- 🔭 I'm currently working on improving my coding skills.
-- 🌱 Learning new technologies and frameworks.
-- 💬 Ask me about web development and programming.
-- ⚡ Fun fact: I love to travel and explore new places.
-
-## 🤝 Let's Connect!
-
-- [LinkedIn](https://www.linkedin.com/in/negi1/)
-- [GitHub](https://github.com/adityaknegi)
-
-Have a nice day and enjoy exploring! 😊
+- LinkedIn: [linkedin.com/in/negi1](https://www.linkedin.com/in/negi1/)
